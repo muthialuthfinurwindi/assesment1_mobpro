@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Travel Cost Calculator</string>
+    <string name="intro">Hitung Biaya Perjalananmu</string>
+    <string name="jarak">Jarak (km)</string>
+    <string name="harga_bbm">Harga Bahan Bakar (Rp/L)</string>
+    <string name="JenisKendaraan">Jenis Kendaraan</string>
+    <string name="motor">Motor</string>
+    <string name="mobil">Mobil</string>
+    <string name="kondisi">Kondisi Mobil</string>
+    <string name="lancar">Halus</string>
+    <string name="macet">Lalu Lintas</string>
+    <string name="hitung">Hitung</string>
+    <string name="reset">Reset</string>
+    <string name="kembali">Kembali</string>
+    <string name="hasil_bbm">Perlu BBM : %1.2f L</string>
+    <string name="hasil_biaya">Total Biaya : Rp %1.0f</string>
+    <string name="input_invalid">Input Tidak Boleh Kosong</string>
+    <string name="tentang_aplikasi">Tentang</string>
+    <string name="copyright">Aplikasi Ini untuk menghitung biaya BBM perjalanan</string>
+    <string name="bagikan">Bagikan</string>
+</resources>
