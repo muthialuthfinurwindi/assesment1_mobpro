@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Travel Cost Calculator</string>
+    <string name="intro">Calculate Your Travel Cost</string>
+
+    <string name="jarak">Distance (km)</string>
+    <string name="harga_bbm">Fuel Price (Rp/L)</string>
+
+    <string name="JenisKendaraan">Vehicle Type</string>
+    <string name="motor">Motorcycle</string>
+    <string name="mobil">Car</string>
+
+    <string name="kondisi">Road Condition</string>
+    <string name="lancar">Smooth</string>
+    <string name="macet">Traffic</string>
+
+    <string name="hitung">Calculate</string>
+    <string name="reset">Reset</string>
+    <string name="kembali">Back</string>
+
+    <string name="hasil_bbm">Fuel Needed : %1.2f L</string>
+    <string name="hasil_biaya">Total Cost : Rp %1.0f</string>
+
+    <string name="input_invalid">Field cannot be empty</string>
+
+    <string name="tentang_aplikasi">About</string>
+    <string name="copyright">This app calculates travel fuel cost</string>
+
+    <string name="bagikan">Share</string>
+
+    <string name="bagikan_template" translatable="false">
+Distance: %1$s km\n
+Fuel Needed: %2$s L\n
+Total Cost: Rp %3$s
+</string>
+</resources>
