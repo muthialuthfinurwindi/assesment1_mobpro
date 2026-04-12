@@ -25,6 +25,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -56,7 +57,9 @@ fun AboutScreen(navController: NavHostController) {
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.primaryContainer
+                    containerColor = Color(0xFF3d85c6),
+                    titleContentColor = Color.White,
+                    navigationIconContentColor = Color.White
                 )
             )
         }
@@ -84,7 +87,7 @@ fun AboutScreen(navController: NavHostController) {
 
             Spacer(modifier = Modifier.height(20.dp))
 
-            // 🔹 TITLE
+            // TITLE
             Text(
                 text = stringResource(R.string.app_name),
                 style = MaterialTheme.typography.titleLarge
@@ -92,7 +95,7 @@ fun AboutScreen(navController: NavHostController) {
 
             Spacer(modifier = Modifier.height(8.dp))
 
-            // 🔹 DESCRIPTION
+            // DESCRIPTION
             Text(
                 text = stringResource(R.string.copyright),
                 style = MaterialTheme.typography.bodyMedium
@@ -100,7 +103,7 @@ fun AboutScreen(navController: NavHostController) {
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            // 🔹 OPTIONAL EXTRA INFO
+            // OPTIONAL EXTRA INFO
             Text(
                 text = "Version 1.0",
                 style = MaterialTheme.typography.bodySmall

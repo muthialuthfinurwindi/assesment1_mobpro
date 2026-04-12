@@ -13,6 +13,7 @@
     <string name="hitung">Hitung</string>
     <string name="reset">Reset</string>
     <string name="kembali">Kembali</string>
+    <string name="estimasi">Perkiraan Estimasi</string>
     <string name="hasil_bbm">Perlu BBM : %1.2f L</string>
     <string name="hasil_biaya">Total Biaya : Rp %1.0f</string>
     <string name="input_invalid">Input Tidak Boleh Kosong</string>

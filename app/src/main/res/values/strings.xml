@@ -16,7 +16,8 @@
     <string name="hitung">Calculate</string>
     <string name="reset">Reset</string>
     <string name="kembali">Back</string>
-
+    <string name="estimasi">Estimation</string>
+\
     <string name="hasil_bbm">Fuel Needed : %1.2f L</string>
     <string name="hasil_biaya">Total Cost : Rp %1.0f</string>
 
@@ -29,7 +30,10 @@
 
     <string name="bagikan_template" translatable="false">
 Distance: %1$s km\n
-Fuel Needed: %2$s L\n
-Total Cost: Rp %3$s
+Fuel Price: Rp %2$s\n
+Vehicle Type: %3$s\n
+Road Condition: %4$s\n
+Fuel Needed: %5$.2f L\n
+Total Cost: Rp %6$.0f
 </string>
 </resources>
